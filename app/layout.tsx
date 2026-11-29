@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Noto_Sans, Noto_Serif } from "next/font/google";
 import "./globals.css";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 
 // Noto Serif voor koppen en lopende tekst, Noto Sans voor de interface (zie Figma en docs/design.md).
 const notoSans = Noto_Sans({ subsets: ["latin"], variable: "--font-sans" });
@@ -22,7 +23,10 @@ export default function RootLayout({
       lang="nl"
       className={`h-full antialiased font-serif ${notoSans.variable} ${notoSerif.variable}`}
     >
-      <body className="min-h-full flex flex-col bg-canvas">{children}</body>
+      <body className="min-h-full flex flex-col bg-canvas">
+        {children}
+        <GoogleAnalytics />
+      </body>
     </html>
   );
 }
