@@ -31,7 +31,8 @@ Eén naam uit `docs/design.md` botst met shadcn en heet in de code anders: desig
 
 Deze onderdelen staan wel in de app, maar nog niet hier:
 
-- Statuslabel (in `ZaakKaart`). `components/ui/badge.tsx` bestaat, maar is nog shadcn-stijl.
+- `ZaakKaart` gebruikt nog een eigen statuslabel. Het nieuwe Statuslabel (Basis) en de Voortgangsbalk (Basis) worden
+  nu alleen in het klikmodel (`app/klikmodel`) gebruikt. `components/ui/badge.tsx` is nog shadcn-stijl.
 - Melding voor fout, tip en succes (op meerdere plekken)
 - Kaart (`components/ui/card.tsx`, nog shadcn-stijl) en voortgangsbalk (`components/ui/progress.tsx`)
 - Wachtlijstformulier, zaakkaart, testbalk
